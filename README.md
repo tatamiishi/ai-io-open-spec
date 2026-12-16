@@ -6,6 +6,12 @@ AI が書く「つなぎ方の表」で IO の箱を動かし、人が許して�
 An open technical disclosure: an AI (LLM) writes a small "wiring table" that changes how a digital I/O box behaves,
 and outputs stay in a safe state until a human approves them. Published openly so that anyone can use it.
 
+## 引用 / How to cite
+
+引用するときは、この番号（DOI）を示してください。 / Please cite this DOI:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291411.svg)](https://doi.org/10.5281/zenodo.25291411) Tatamiishi (2026). *AI-written wiring tables for an I/O box, with human approval before outputs are armed (SUMI and approval)*. Version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.25291411
+
 ## 中身 / Contents
 
 | ファイル | 中身 |
@@ -18,6 +24,7 @@ and outputs stay in a safe state until a human approves them. Published openly s
 | 版 | 日付 | 変えた所 |
 |---|---|---|
 | 1.0 | 2026-12-16 | 最初の公開 / First publication |
+| 1.0.1 | 2026-12-16 | 中身は 1.0 と同じ。Zenodo に記録するための出し直し / Same content, re-released for Zenodo archiving |
 
 直すときは版を上げて足します。前の版は消しません（各版は GitHub の Release と Zenodo に残ります）。
 Each version is kept as a GitHub release and archived on Zenodo; earlier versions are never removed.

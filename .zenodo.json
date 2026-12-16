@@ -1,0 +1,13 @@
+{
+  "title": "AI-written wiring tables for an I/O box, with human approval before outputs are armed (SUMI and approval) — open technical disclosure",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>An open technical disclosure. A large language model (LLM), through a tool interface such as MCP, writes a small wiring table that selects how fixed logic primitives (edge detectors, look-up tables, counters, set/reset latches, output selectors) inside a digital I/O box are connected. The table is validated on the host, loaded only while outputs are disarmed, and then runs inside the box without the PC. Outputs stay in a safe state until a human approves an arm request on a separate approval surface that the AI cannot call. Loading a new table cancels any approval; a watchdog, safe state and emergency stop sit behind the table. Also covers an approved set of tables enforced by the box, approval rules that depend on the output power class of the attached terminal board, and variants. The main text is in Japanese with an English abstract.</p>",
+  "creators": [
+    { "name": "Tatamiishi" }
+  ],
+  "license": "cc-by-4.0",
+  "language": "jpn",
+  "keywords": ["LLM", "MCP", "digital I/O", "FPGA", "human approval", "safety", "wiring table", "defensive publication"],
+  "access_right": "open"
+}
